@@ -1,30 +1,40 @@
 {{/* HEADER START */}}
 <!DOCTYPE html>
 <html>
-	<head>
-		<meta charset="UTF-8"/>
-		<meta name="description" content=""/>
-		<meta name="keywords" content=""/>
-		<meta name="author" content=""/>
-		<meta name="viewport" content="width=device-width, initial-scale=1"/>
-		<link rel="stylesheet" type="text/css" href="/res/css/style.css"/>
-		<title>{{.Title}}</title>
-	</head>
-
-	<body>
-		<center>
-			<div class="nav">
-				{{if .AccountID}}
-					<a class="button" href="/account">Account Summary</a>
-					<a class="button" href="/character/create">Create Character</a>
-					<a class="button" href="/account/logout">Logout</a>
-				{{else}}
-					<a class="button" href="/account">Login</a>
-					<a class="button" href="/account/create">Create Account</a>
-					<a class="button" href="/account/recover">Recover Account</a>
-				{{end}}
-				<br>
-				<a class="button" href="/character">Characters</a>
-				<a class="button" href="/world">Worlds</a>
-			</div>
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <link rel="stylesheet" type="text/css" href="/res/css/style.css"/>
+    <title>{{.Title}} - Tibia</title>
+</head>
+<body>
+    <div id="main-container">
+        <div id="header">
+            <h1>TIBIA</h1>
+        </div>
+        <div id="content-wrapper">
+            <div id="nav-column">
+                <div class="nav-box">
+                    <div class="nav-header">Account</div>
+                    <div class="nav-content">
+                        {{if .AccountID}}
+                            <a href="/account">Account Summary</a>
+                            <a href="/character/create">Create Character</a>
+                            <a href="/account/logout">Logout</a>
+                        {{else}}
+                            <a href="/account">Login</a>
+                            <a href="/account/create">Create Account</a>
+                            <a href="/account/recover">Recover Account</a>
+                        {{end}}
+                    </div>
+                </div>
+                <div class="nav-box">
+                    <div class="nav-header">Community</div>
+                    <div class="nav-content">
+                        <a href="/character">Characters</a>
+                        <a href="/world">Worlds</a>
+                    </div>
+                </div>
+            </div>
+            <div id="content-column">
 {{/* HEADER END */}}
